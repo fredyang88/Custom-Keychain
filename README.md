@@ -10,6 +10,6 @@ A push button cycles between screen modes, on/off for power conservation.
 - Push button
 
 ## Wiring
-![Schematic_Key](images/Schematic_key.jpg)
+![Schematic_Key](Schematic_key.jpg)
 ## Code
 
